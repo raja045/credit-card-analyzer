@@ -1,0 +1,42 @@
+# --- General ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# --- Node / Next.js (frontend) ---
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.vercel/
+frontend/.turbo/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-lock.yaml
+frontend/.env
+frontend/.env.*
+
+# --- Python / FastAPI (backend) ---
+backend/__pycache__/
+backend/*.py[cod]
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/.ruff_cache/
+backend/.coverage
+backend/coverage.xml
+backend/.venv/
+backend/venv/
+backend/env/
+backend/.env
+backend/.env.*
+
+# --- OS / tooling ---
+*.swp
+*.swo
+
+# --- Optional: container & build artifacts ---
+**/dist/
+**/build/
+docker-data/
